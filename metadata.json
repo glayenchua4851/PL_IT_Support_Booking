@@ -1,0 +1,8 @@
+{
+  "name": "IT Consultation Booking System",
+  "description": "A professional scheduling system for IT consultations allowing admins to set availability and students to book slots for technical support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
